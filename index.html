@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="hi">
+
+<head>
+    <meta charset="utf-8">
+   
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>GOUTAM</title>
+    <meta name="claude:search"
+        content="Single-card cricket channel landing page for Shankar SK: round logo, cricket channel pill, big title, three feature tiles, a blue Telegram join button and small disclaimer. Dark green glass card with cricket balls, like a Telegram channel promo page.">
+    <style>
+        :root {
+            color-scheme: dark;
+            --text: #f2fff0;
+            --muted: #a9c3a6;
+            --lime: #b6ff00;
+            --card: rgba(20, 40, 22, .72);
+            --line: #6f9f1a;
+            box-sizing: border-box;
+            padding-top: env(safe-area-inset-top, 0px);
+            padding-bottom: env(safe-area-inset-bottom, 0px)
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        html,
+        body {
+            height: 100%;
+            margin: 0
+        }
+
+        body {
+            background: repeating-linear-gradient(90deg, rgba(255, 255, 255, .03) 0 2px, transparent 2px 90px), radial-gradient(600px 420px at 50% 30%, #1f5a1c, #0b2a10 60%, #06160a);
+            color: var(--text);
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 18px;
+            overflow-x: hidden;
+            position: relative
+        }
+
+        .ball {
+            position: fixed;
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 35% 30%, #ff6a5c, #c2160c 60%, #7a0a05);
+            box-shadow: inset -8px -10px 18px rgba(0, 0, 0, .35);
+            z-index: 0
+        }
+
+       
+        .b1 {
+            top: -30px;
+            right: -35px
+        }
+
+        .b2 {
+            bottom: -40px;
+            left: -45px;
+            width: 150px;
+            height: 150px
+        }
+
+        .card {
+            position: relative;
+            z-index: 1;
+            width: 100%;
+            max-width: 420px;
+            background: var(--card);
+            border: 2px solid var(--line);
+            border-radius: 34px;
+            padding: 28px 20px 20px;
+            text-align: center;
+            backdrop-filter: blur(8px);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, .5)
+        }
+
+        .logo {
+            width: 112px;
+            height: 112px;
+            margin: 0 auto 14px;
+            border-radius: 50%;
+            border: 6px solid #2dff6a;
+            box-shadow: 0 0 28px rgba(45, 255, 106, .55);
+            background: linear-gradient(135deg, #f5b800, #ff8a00);
+            display: grid;
+            place-items: center;
+            font-size: 2.2rem;
+            font-weight: 900;
+            color: #2a1700;
+            overflow: hidden
+        }
+
+        .logo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover
+        }
+
+        .pill {
+            display: inline-block;
+            background: var(--lime);
+            color: #1a2a00;
+            font-weight: 800;
+            padding: 8px 20px;
+            border-radius: 999px;
+            font-size: .95rem
+        }
+
+        h1 {
+            font-size:25px;
+            margin: 14px 0 8px;
+            line-height: 1.05;
+            letter-spacing: .5px;
+            background: linear-gradient(90deg, #f0ffb0, #b6ff00 60%, #35e06a);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent
+        }
+
+        p.s {
+            margin: 0 0 18px;
+            color: #dfeedd;
+            font-size: 1.02rem
+        }
+
+        .tiles {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 9px;
+            margin-bottom: 18px
+        }
+
+        .tiles div {
+            background: rgba(5, 15, 8, .75);
+            border: 1.5px solid #2f5a22;
+            border-radius: 16px;
+            padding: 12px 4px;
+            font-size: .78rem;
+            font-weight: 600
+        }
+
+        .tiles b {
+            display: block;
+            font-size: 1.7rem;
+            margin-bottom: 4px
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background: linear-gradient(180deg, #38b6ec, #1f8fd0);
+            border: 2px solid #86d3f7;
+            color: #fff;
+            font-weight: 800;
+            font-size: 1.2rem;
+            padding: 16px;
+            border-radius: 22px;
+            text-decoration: none;
+            box-shadow: 0 8px 24px rgba(31, 143, 208, .45)
+        }
+
+        .btn svg {
+            width: 26px;
+            height: 26px;
+            fill: #fff
+        }
+
+        .dis {
+            margin: 16px 0 8px;
+            color: var(--muted);
+            font-size: .74rem;
+            line-height: 1.5
+        }
+
+        .links {
+            font-size: .76rem
+        }
+
+        .links a {
+            color: #cfe8cc;
+            margin: 0 7px;
+            text-decoration: none
+        }
+
+        .m {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(2, 10, 4, .85);
+            z-index: 10;
+            align-items: center;
+            justify-content: center;
+            padding: 18px
+        }
+
+        .m:target {
+            display: flex
+        }
+
+        .m div {
+            background: #10261a;
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            max-width: 440px;
+            width: 100%;
+            max-height: 80vh;
+            overflow: auto;
+            padding: 22px;
+            text-align: left
+        }
+
+        .m h2 {
+            margin: 0 0 10px;
+            font-size: 1.2rem;
+            color: var(--lime)
+        }
+
+        .m ul {
+            margin: 0 0 14px;
+            padding-left: 18px;
+            color: #c4d9c1;
+            font-size: .92rem
+        }
+
+        .m .x {
+            color: #1a2a00;
+            background: var(--lime);
+            padding: 8px 18px;
+            border-radius: 999px;
+            text-decoration: none;
+            font-weight: 700;
+            display: inline-block
+        }
+    </style>
+   
+</head>
+
+<body>
+   
+    <main class="card">
+        <div class="logo" id="logo"><img src="https://i.postimg.cc/GhX6wT7m/IMG-20261209-114340-541.jpg"
+                alt="Shankar SK" onerror="this.parentNode.textContent='SK'"></div>
+        <h1>GOUTAM KUMAR JHA</h1>
+        <p class="s">Regular Market Updates</p>
+        <p class="s">Welcome To Our Professional Tr@ding Channel!</p>
+        <div class="tiles">
+            <div><b>📅</b>Daily Updates</div>
+            <div><b>📊</b> Analysis</div>
+            <div><b>🏆</b>Results</div>
+        </div>
+        <a class="btn" id="join" href="https://t.me/+SdOncTi0PTEyOTI1" target="_blank" rel="noopener"><svg
+                viewBox="0 0 24 24">
+                <path
+                    d="M21.5 3.3 2.7 10.6c-1.3.5-1.3 1.3-.2 1.6l4.8 1.5 1.8 5.6c.2.6.4.8.9.8s.7-.2 1-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.2-15.1c.3-1.3-.5-1.9-1.5-1.4zM8.4 13.4l9.7-6.1c.5-.3.9-.1.5.2l-8.1 7.3-.3 3.3z" />
+            </svg>Channel Join Karo</a>
+       
+       
+    </main>
+
+   
+    
+   
+    <script>
+        document.getElementById('join').addEventListener('click', function () {
+            try { if (window.fbq) { fbq('track', 'Lead'); fbq('track', 'Subscribe'); } } catch (e) { }
+        });
+    </script>
+</body>
+
+</html>
+<script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public"
+    data-netlify-site-id="0419f215-37ee-423e-b134-3e071f0f2bb2" data-app-host="app.netlify.com"
+    data-account-tier="free"></script>
